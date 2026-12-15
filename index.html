@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d1b">
+  <meta name="description" content="Jeongchan Kim is an M.S. student at KAIST AI and a researcher in the AI for Science subgroup at BISPL.">
+  <meta property="og:title" content="Jeongchan Kim — AI for Science">
+  <meta property="og:description" content="Research in molecular generation, protein dynamics, and biomedical imaging at KAIST AI.">
+  <meta property="og:type" content="profile">
+  <title>Jeongchan Kim — AI for Science</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Jeongchan Kim, back to top"><span class="brand-mark" aria-hidden="true">JK</span><span class="brand-name">JEONGCHAN KIM</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#publications">Papers</a>
+        <a href="#research">Research</a>
+        <a href="#background">Background</a>
+      </nav>
+      <a class="header-contact" href="mailto:jchan.kim@kaist.ac.kr">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow intro-label"><span aria-hidden="true"></span> AI FOR SCIENCE <span class="label-slash" aria-hidden="true">/</span> KAIST</p>
+          <h1 id="intro-title">Jeongchan Kim<span class="name-dot" aria-hidden="true">.</span></h1>
+          <p class="bio">I’m an M.S. student at KAIST’s Kim Jaechul Graduate School of AI. I work in the AI for Science subgroup at <a href="https://bispl-website.github.io/">BISPL</a>, advised by <a href="https://scholar.google.com/citations?user=HNMjoNEAAAAJ&amp;hl=en">Prof. Jong Chul Ye</a>.</p>
+          <p class="bio research-brief">I study generation, co-generation, and reward guidance for DNA, ligands, and proteins, from sequences and structures to molecular dynamics. I start by asking what the data reveal about a scientific problem, then draw on statistics, mathematics, and physics to turn those insights into inductive biases for deep learning.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#publications">View publications <span aria-hidden="true">↓</span></a>
+            <a class="inline-action" href="https://github.com/Jeongchan-Kim">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="inline-action" href="https://www.linkedin.com/in/jeongchan-kim-29116429b">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <div class="portrait-frame">
+            <img class="portal-art" src="assets/portal.webp" width="800" height="800" alt="" fetchpriority="high">
+            <img class="profile-photo" src="assets/jeongchan-kim.webp" width="665" height="788" alt="Jeongchan Kim presenting his research" fetchpriority="high">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="publications" class="section container" aria-labelledby="papers-title">
+      <div class="section-heading">
+        <h2 id="papers-title">Publications<span aria-hidden="true">.</span></h2>
+        <p class="section-note"><span aria-hidden="true">*</span> Equal contribution</p>
+      </div>
+
+      <div class="paper-list">
+        <article class="paper paper-dna">
+          <a class="paper-image" href="https://arxiv.org/abs/2605.11368" aria-label="Read the LPDP preprint on arXiv">
+            <img src="assets/lpdp.webp" width="900" height="600" alt="Illustration of DNA strands of different lengths, with one strand highlighted" loading="lazy">
+          </a>
+          <div class="paper-details">
+            <p class="eyebrow paper-topic">DNA generation <span aria-hidden="true">/</span> 2026 preprint</p>
+            <h3>LPDP: Inference-Time Reward Control for Variable-Length DNA Generation with Edit Flows</h3>
+            <p class="authors"><strong>Jeongchan Kim</strong>, Yunkyung Ko, Jong Chul Ye</p>
+            <p class="paper-summary">Guides a pre-trained Edit Flow toward a reward at inference time while allowing generated DNA sequences to vary in length.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2605.11368">arXiv <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="paper paper-protein">
+          <a class="paper-image" href="https://arxiv.org/abs/2612.18259" aria-label="Read the ProtWorld preprint on arXiv">
+            <img src="assets/protworld.webp" width="900" height="600" alt="Illustration of a protein ribbon taking three conformations over time" loading="lazy">
+          </a>
+          <div class="paper-details">
+            <p class="eyebrow paper-topic">Protein dynamics <span aria-hidden="true">/</span> 2026 preprint</p>
+            <h3>ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics</h3>
+            <p class="authors"><strong>Jeongchan Kim</strong>, Hongeun Kim, Jong Chul Ye</p>
+            <p class="paper-summary">Predicts future protein conformations at specified time lags and uses learned action codes to steer trajectories toward target states.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2612.18259">arXiv <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="paper paper-unpaired">
+          <a class="paper-image" href="https://arxiv.org/abs/2603.03769" aria-label="Read the unpaired MRI enhancement preprint on arXiv">
+            <img src="assets/unpaired-mri.webp" width="900" height="600" alt="Illustration of an energy bridge linking two separate brain MRI displays" loading="lazy">
+          </a>
+          <div class="paper-details">
+            <p class="eyebrow paper-topic">Unpaired MRI <span aria-hidden="true">/</span> 2026 preprint</p>
+            <h3>DMD-augmented Unpaired Neural Schrödinger Bridge for Ultra-Low Field MRI Enhancement</h3>
+            <p class="authors">Youngmin Kim*, Jaeyun Shin*, <strong>Jeongchan Kim*</strong>, Taehoon Lee, Jaemin Kim, Peter Hsu, Jelle Veraart, Jong Chul Ye</p>
+            <p class="paper-summary">Combines a neural Schrödinger bridge with diffusion-guided distribution matching and anatomical regularization for unpaired 64 mT-to-3 T MRI translation.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2603.03769">arXiv <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="paper paper-paired">
+          <a class="paper-image" href="https://link.springer.com/chapter/10.1007/978-3-032-23344-8_13" aria-label="Read the paired MRI enhancement paper on Springer">
+            <img src="assets/paired-mri.webp" width="900" height="600" alt="Illustration of two aligned MRI scans on a shared console, with the enhanced scan on the right" loading="lazy">
+          </a>
+          <div class="paper-details">
+            <p class="eyebrow paper-topic">Paired MRI <span aria-hidden="true">/</span> ULF-EnC 2025 · Springer LNCS, 2026</p>
+            <h3>Ultra-Low-Field Brain MRI Enhancement using Resfusion and Residual Artifact Suppression Network</h3>
+            <p class="authors">Youngmin Kim*, <strong>Jeongchan Kim*</strong>, Taehoon Lee*, Jaeyun Shin*, Suhyeon Lee, Jongchul Ye</p>
+            <p class="paper-summary">Uses paired 64 mT and 3 T scans to train a multi-contrast Resfusion model, then reduces residual artifacts in the enhanced images.</p>
+            <div class="paper-links"><a href="https://link.springer.com/chapter/10.1007/978-3-032-23344-8_13">Paper <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="research" class="section container" aria-labelledby="research-title">
+      <div class="section-heading"><h2 id="research-title">Ongoing research<span aria-hidden="true">.</span></h2></div>
+      <div class="research-grid">
+        <article class="research-card">
+          <p class="eyebrow research-area">Virtual Cell</p>
+          <h3>Sparse Perturbation Response Prediction</h3>
+          <p>Uses a matrix-normal Gaussian process to predict how unseen cell lines respond to genetic and chemical perturbations from 0–100 measurements, while selecting which perturbations to measure.</p>
+        </article>
+        <article class="research-card">
+          <p class="eyebrow research-area">Statistical genetics</p>
+          <h3>Bayesian SNP Fine-Mapping</h3>
+          <p>Jointly models functional annotations and a polygenic background to estimate posterior probabilities for groups of variants in tight linkage disequilibrium.</p>
+        </article>
+        <article class="research-card">
+          <p class="eyebrow research-area">Protein design</p>
+          <h3>Pocket-Conditioned Peptide Binder Design</h3>
+          <p>Uses <strong>variable-length co-generation</strong> of peptide sequence and all-atom structure for a target protein pocket, with a world model that predicts structural changes as residues are added.</p>
+        </article>
+        <article class="research-card">
+          <p class="eyebrow research-area">Controllable generation</p>
+          <h3>Multi-Objective Molecular Design</h3>
+          <p>Studies how to steer a molecular diffusion model toward requested property gains while keeping changes to protected properties within specified limits.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="background" class="section container" aria-labelledby="background-title">
+      <div class="section-heading"><h2 id="background-title">Background<span aria-hidden="true">.</span></h2></div>
+      <div class="background-grid">
+        <div class="credentials">
+          <section class="background-block" aria-labelledby="education-title">
+            <h3 id="education-title" class="subhead">Education</h3>
+            <ol class="timeline">
+              <li>
+                <p class="eyebrow date">2026–Present</p>
+                <h4>KAIST</h4>
+                <p>M.S. in Artificial Intelligence, Kim Jaechul Graduate School of AI. Expected February 2028.</p>
+              </li>
+              <li>
+                <p class="eyebrow date">2020–2026</p>
+                <h4>Korea University</h4>
+                <p>Biomedical Engineering with a double major in Electrical Engineering.</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="background-block honors" aria-labelledby="honors-title">
+            <h3 id="honors-title" class="subhead">Honors</h3>
+            <ul class="honors-list">
+              <li><strong>RARE25 · 4th Place</strong><br>Endoscopic Vision Challenge, MICCAI 2025</li>
+              <li><strong>Korea National Science &amp; Technology Scholarship</strong><br>Four-year full tuition scholarship</li>
+              <li><strong>K-Data Science Hackathon · 3rd Place</strong><br>Korean Data Science Consortium, 2024</li>
+              <li><strong>Entrepreneurship Scholarship</strong><br>Korea University, 2024</li>
+              <li><strong>Industrial Engineer Optical System</strong><br>HRDK, 2023</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="background-block experience" aria-labelledby="experience-title">
+          <h3 id="experience-title" class="subhead">Experience</h3>
+          <ol class="timeline">
+            <li>
+              <p class="eyebrow date">Jul 2025–Mar 2026</p>
+              <h4>BISPL, KAIST <span>Research Intern</span></h4>
+              <p>Co-developed paired and unpaired methods for ultra-low-field brain MRI enhancement.</p>
+            </li>
+            <li>
+              <p class="eyebrow date">Mar–Jun 2025</p>
+              <h4>MEDAI <span>Part-Time AI Developer</span></h4>
+              <p>Modeled atrophic gastritis risk and biomarkers from endoscopy images and worked on renal vessel extraction from CT.</p>
+            </li>
+            <li>
+              <p class="eyebrow date">Jan–Jun 2025</p>
+              <h4>Seoul National University <span>Research Intern</span></h4>
+              <p>Integrated sequence and pathology data and studied fresh-frozen to FFPE image translation.</p>
+            </li>
+            <li>
+              <p class="eyebrow date">Jul–Aug 2024</p>
+              <h4>KAIST <span>Research Intern</span></h4>
+              <p>Developed an ultrasound reconstruction method and implemented it on Verasonics for real-time imaging.</p>
+            </li>
+            <li>
+              <p class="eyebrow date">Sep 2023–Jan 2024</p>
+              <h4>KIST Europe <span>Research Intern</span></h4>
+              <p>Developed cell-type prediction models for histology and worked on brain and alveolar organoid culture.</p>
+            </li>
+          </ol>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="Jeongchan Kim, back to top"><span class="brand-mark" aria-hidden="true">JK</span><span>Jeongchan Kim</span></a>
+      <div class="footer-links">
+        <a href="mailto:jchan.kim@kaist.ac.kr">Email <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Jeongchan-Kim">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/jeongchan-kim-29116429b">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://jeongchankimbme.tistory.com/">Blog <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
