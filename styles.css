@@ -284,7 +284,7 @@ section[id] { scroll-margin-top: 20px; }
 .paper-details { padding: 23px 28px; align-self: center; }
 .paper-topic { margin-bottom: 7px; color: var(--paper-accent); }
 .paper-topic span { display: inline-block; margin-inline: 3px; }
-.paper h3, .research-card h3 {
+.paper h3 {
   font-size: clamp(1.15rem, 1.75vw, 1.48rem);
   font-weight: 700;
   line-height: 1.25;
@@ -307,26 +307,11 @@ section[id] { scroll-margin-top: 20px; }
 .paper-links a:hover { border-color: var(--paper-accent); }
 .paper-links span { font-size: .85rem; }
 
-.research-grid, .background-grid {
+.background-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(25px, 6vw, 85px);
 }
-.research-card {
-  --area: #d7ff69;
-  background: #181324;
-  border: 1px solid #382e4a;
-  border-radius: 12px;
-  padding: 23px;
-}
-.research-card:nth-child(2) { --area: #c4a9ff; }
-.research-card:nth-child(3) { --area: #87edd5; }
-.research-card:nth-child(4) { --area: #ffaed3; }
-.research-area { margin-bottom: 6px; color: var(--area); }
-.research-card h3 { margin: 0 0 7px; }
-.research-card > p:last-child { color: var(--muted); font-size: .97rem; }
-
-.background-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(25px, 6vw, 85px); }
 .subhead { margin-bottom: 17px; font: 800 2.08rem/1 var(--display); }
 .background-block { padding: 3px 0; }
 .honors { margin-top: 35px; }
@@ -382,8 +367,7 @@ section[id] { scroll-margin-top: 20px; }
   .paper-image { aspect-ratio: 1.84; min-height: auto; }
   .paper-details { padding: 18px; }
   .paper h3 { font-size: 1.2rem; }
-  .research-grid, .background-grid { grid-template-columns: minmax(0, 1fr); }
-  .research-card { padding: 19px; }
+  .background-grid { grid-template-columns: minmax(0, 1fr); }
   .honors { margin-top: 24px; }
   .site-footer { margin-top: 42px; }
   .footer-inner { align-items: flex-start; justify-content: center; flex-direction: column; min-height: 118px; gap: 13px; }
